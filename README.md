@@ -150,21 +150,21 @@ Read the full technical and business report here: [Beachbot.pdf](./docs/Beachbot
 
 | Date | Competition / Event | Award / Recognition |
 | :--- | :--- | :--- |
-| **April 2024** | **HKNETEA 第六屆大灣區 STEAM 卓越獎 2024** | Silver Award (銀獎) |
+| **April 2024** | **HKNETEA 6th Greater Bay Area STEAM Excellence Award 2024** | Silver Award |
 | **June 17, 2024** | **VTC Carbon Neutrality Forum 2024** | Outstanding Sustainability Project Showcase |
-| **June 2024** | **第10屆香港大學生創新及創業大賽**<br>*(The 10th Hong Kong University Student Innovation & Entrepreneurship Competition)* | Certificate of Award |
+| **June 2024** | **The 10th Hong Kong University Student Innovation & Entrepreneurship Competition** | Certificate of Award |
 | **June 26, 2024** | **ITCC Innovation Awards 2024** | Certificate of Silver Award |
 | **July 6, 2024** | **YDC Dare to Change Business Pitch Competition** | Certificate of Excellence |
-| **July 2024** | **第十九屆海峽兩岸暨港澳大學生程式設計競賽** | Third Prize |
-| **August 20, 2024** | **楊建文青年工業發展培育計劃 – 工業項目小組研習及比賽**<br>*(Yeung Kin Man Youth Industrial Incubation Programme)* | 資訊科技學科季軍 & 最佳錄影比賽亞軍 |
+| **July 2024** | **The 19th Cross-Strait, Hong Kong & Macao University Student Programming Competition** | Third Prize |
+| **August 20, 2024** | **Yeung Kin Man Youth Industrial Incubation Programme – Industrial Project Competition** | 2nd Runner-up (Information Technology) & 1st Runner-up (Best Video Award) |
 
 ### Competition Highlights
 
-| ITCC Innovation Awards 2024<br>*(Certificate of Silver Award)* | 楊建文青年工業發展培育計劃<br>*(資訊科技學科季軍 & 最佳錄影比賽亞軍)* |
+| ITCC Innovation Awards 2024<br>*(Certificate of Silver Award)* | Yeung Kin Man Youth Industrial Incubation Programme<br>*(2nd Runner-up in IT & 1st Runner-up in Best Video)* |
 | :---: | :---: |
 | <img src="./images/achievements/competition1.jpeg" alt="ITCC Innovation Awards 2024" width="380" /> | <img src="./images/achievements/competition2.jpeg" alt="Yeung Kin Man Youth Industrial Incubation Programme" width="380" /> |
 
-| YDC Dare to Change Business Pitch Competition<br>*(Certificate of Excellence)* | 第10屆香港大學生創新及創業大賽<br>*(Certificate of Award)* |
+| YDC Dare to Change Business Pitch Competition<br>*(Certificate of Excellence)* | The 10th Hong Kong University Student Innovation & Entrepreneurship Competition<br>*(Certificate of Award)* |
 | :---: | :---: |
 | <img src="./images/achievements/competition3.jpeg" alt="YDC Dare to Change Business Pitch Competition" width="380" /> | <img src="./images/achievements/competition4.jpeg" alt="The 10th Hong Kong University Student Innovation & Entrepreneurship Competition" width="380" /> |
 
