@@ -148,13 +148,29 @@ Read the full technical and business report here: [Beachbot.pdf](./docs/Beachbot
 
 ## Achievements & Competitions
 
-| Competition | Award / Recognition | Photo |
-| :--- | :--- | :---: |
-| **ITCC Innovation Awards 2024** | Silver Award | <img src="./images/achievements/competition1.jpeg" alt="ITCC Innovation Awards 2024" width="360" /> |
-| **Industrial Project Competition** | Silver Award | <img src="./images/achievements/competition2.jpeg" alt="Industrial Project Competition" width="360" /> |
-| **YDC Dare to Change Business Pitch** | Certificate | <img src="./images/achievements/competition3.jpeg" alt="YDC Dare to Change Business Pitch" width="360" /> |
-| **Hong Kong University Student Innovation & Entrepreneurship** | Certificate | <img src="./images/achievements/competition4.jpeg" alt="HK University Student Innovation & Entrepreneurship" width="360" /> |
-| **IoT Data Hackathon 2024** | Participation | <img src="./images/achievements/competition5.jpeg" alt="IoT Data Hackathon 2024" width="360" /> |
+| Date | Competition / Event | Award / Recognition |
+| :--- | :--- | :--- |
+| **April 2024** | **HKNETEA 第六屆大灣區 STEAM 卓越獎 2024** | Silver Award (銀獎) |
+| **June 17, 2024** | **VTC Carbon Neutrality Forum 2024** | Outstanding Sustainability Project Showcase |
+| **June 2024** | **第10屆香港大學生創新及創業大賽**<br>*(The 10th Hong Kong University Student Innovation & Entrepreneurship Competition)* | Certificate of Award |
+| **June 26, 2024** | **ITCC Innovation Awards 2024** | Certificate of Silver Award |
+| **July 6, 2024** | **YDC Dare to Change Business Pitch Competition** | Certificate of Excellence |
+| **July 2024** | **第十九屆海峽兩岸暨港澳大學生程式設計競賽** | Third Prize |
+| **August 20, 2024** | **楊建文青年工業發展培育計劃 – 工業項目小組研習及比賽**<br>*(Yeung Kin Man Youth Industrial Incubation Programme)* | 資訊科技學科季軍 & 最佳錄影比賽亞軍 |
+
+### Competition Highlights
+
+| ITCC Innovation Awards 2024<br>*(Certificate of Silver Award)* | 楊建文青年工業發展培育計劃<br>*(資訊科技學科季軍 & 最佳錄影比賽亞軍)* |
+| :---: | :---: |
+| <img src="./images/achievements/competition1.jpeg" alt="ITCC Innovation Awards 2024" width="380" /> | <img src="./images/achievements/competition2.jpeg" alt="Yeung Kin Man Youth Industrial Incubation Programme" width="380" /> |
+
+| YDC Dare to Change Business Pitch Competition<br>*(Certificate of Excellence)* | 第10屆香港大學生創新及創業大賽<br>*(Certificate of Award)* |
+| :---: | :---: |
+| <img src="./images/achievements/competition3.jpeg" alt="YDC Dare to Change Business Pitch Competition" width="380" /> | <img src="./images/achievements/competition4.jpeg" alt="The 10th Hong Kong University Student Innovation & Entrepreneurship Competition" width="380" /> |
+
+| IoT Data Hackathon 2024 |
+| :---: |
+| <img src="./images/achievements/competition5.jpeg" alt="IoT Data Hackathon 2024" width="420" /> |
 
 ---
 
